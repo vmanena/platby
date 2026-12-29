@@ -11,11 +11,11 @@ Použijte [jednorázovou virtuální kartu](#jednorazova-virtualni-karta). Pokud
 
 Pravidelné předplatné
 
-[Samostatná virtuální karta](#virtualni-karta), ideálně pro každé předplatné jiná
+[Samostatná virtuální karta](#virtualni-karta), ideálně pro každé předplatné jiná.
 
 Výběr z bankomatu
 
-Fyzická karta nebo bezkontaktní výběr, pokud je dostupný
+Fyzická karta nebo bezkontaktní výběr, pokud je dostupný.
 
 Rezervace hotelu či půjčení auta
 
