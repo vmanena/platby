@@ -57,3 +57,11 @@ Jednorázová platba za službu
 Na co si dát pozor
 
 Nepoužívejte ji pro předplatné nebo rezervaci, při které se peníze strhnou později. Ani tato karta vás neochrání před nepoctivým prodejcem.
+
+A co kreditní karta?
+
+**Debetní kartou** platíte penězi ze svého běžného účtu. **Kreditní kartou** si na nákup půjčujete od banky. Obě karty mohou být plastové i virtuální.
+
+Když někdo zneužije vaši kreditní kartu, peníze vám neodejdou přímo z běžného účtu. **Před podvodníky vás ale kreditka sama o sobě neochrání.**
+
+I u kreditky si [nastavte limity](#limity) a zapněte upozornění na každou platbu. Pokud vám přijde upozornění na platbu, kterou jste neprovedli, [kartu hned zablokujte a kontaktujte banku](#pomoc).
