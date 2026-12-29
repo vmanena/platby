@@ -60,7 +60,8 @@ Nepoužívejte ji pro předplatné nebo rezervaci, při které se peníze strhno
 
 A co kreditní karta?
 
-**Debetní kartou** platíte penězi ze svého běžného účtu. **Kreditní kartou** si na nákup půjčujete od banky. Obě karty mohou být plastové i virtuální.
+Spousta lidí říká „kreditka“ i kartě, která je ve skutečnosti debetní.\
+**Debetní kartou** platíte penězi ze svého běžného účtu. **Kreditní kartou** si na nákup půjčujete od banky. Obě karty mohou být [plastové](#plastova-karta) i [virtuální](#virtualni-karta).
 
 Když někdo zneužije vaši kreditní kartu, peníze vám neodejdou přímo z běžného účtu. **Před podvodníky vás ale kreditka sama o sobě neochrání.**
 
