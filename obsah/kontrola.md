@@ -10,7 +10,7 @@ Používám samostatnou virtuální kartu.
 
 Mám zapnutá upozornění na platby.
 
-Vím, jak rychle zablokovat kartu.
+Vím, jak rychle zablokovat kartu, a mám uložené číslo banky pro blokování karet.
 
 Pravidelně kontroluji svá předplatná.
 

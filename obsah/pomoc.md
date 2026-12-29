@@ -12,6 +12,8 @@ Někdo zneužil vaši kartu?
 
 **Oznamte podvod policii.** Pokud máte podezření na trestný čin, obraťte se na Policii ČR. V naléhavém případě volejte 158.
 
+**Uložte si číslo banky už teď.** Telefonní číslo pro blokování karet si uložte do kontaktů v mobilu, například pod názvem „Blokace karty – název banky“. Číslo si zjistěte v bankovní aplikaci nebo na oficiálním webu banky. Při ztrátě karty nebo podezření na její zneužití ho nebudete muset ve stresu hledat.
+
 Kde najdete další informace a pomoc
 
 [Česká národní banka – Online podvody: Chraňte své peníze!](https://www.cnb.cz/cs/dohled-financni-trh/ochrana-spotrebitele/online-podvody-chrante-sve-penize/)
