@@ -1,0 +1,29 @@
+name: Sestavení průvodce
+on:
+  push:
+    branches: [main]
+    paths: ['obsah/**', 'src/**', 'package*.json', '.github/workflows/astro-obsah.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: platby-astro
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+      - run: npm ci
+      - run: npm run build
+      - run: |
+          cp dist/index.html index.html
+          git add index.html
+          git diff --cached --quiet && exit 0
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Aktualizovat HTML podle Markdownu'
+          git push origin HEAD:main
