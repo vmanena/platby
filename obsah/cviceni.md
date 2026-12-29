@@ -16,4 +16,6 @@ Po dokončení a zaúčtování nákupu kartu zrušte, pokud ji už nepotřebuj
 
 Pokud nechcete nic kupovat, můžete si ostatní kroky vyzkoušet i bez platby. Před vytvořením karty si ověřte případné poplatky.
 
+**Uložte si číslo banky už teď.** Telefonní číslo pro blokování karet si uložte do kontaktů v mobilu, například pod názvem „Blokace karty – název banky“. Číslo si zjistěte v bankovní aplikaci nebo na oficiálním webu banky. Při ztrátě karty nebo podezření na její zneužití ho nebudete muset ve stresu hledat.
+
 **Až budete někdy potřebovat rychle zablokovat kartu, budete už vědět, jak na to.**
