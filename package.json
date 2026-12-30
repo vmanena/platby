@@ -1,1 +1,1 @@
-{"name":"platby","private":true,"type":"module","scripts":{"build":"astro build","dev":"astro dev"},"dependencies":{"astro":"7.5.4","markdown-it":"14.1.1"}}
+{"name":"platby","private":true,"type":"module","scripts":{"build":"astro build && node -e \"const id=process.env.CF_PAGES_COMMIT_SHA; if(id) require('node:fs').writeFileSync('dist/build-id.txt',require('node:crypto').createHash('sha256').update(id).digest('hex'))\"","dev":"astro dev"},"dependencies":{"astro":"7.5.4","markdown-it":"14.1.1"}}
